@@ -13,7 +13,21 @@
 
   <main>
     <h1>영화관 근처 음식점</h1>
-    <!-- 입력이 필요하면 여기에 둡니다(예: <input id="q" type="search">). 이벤트는 app.js에서 addEventListener로 -->
+    <p class="guide-text">영화관 이름을 검색하면 반경 500m 이내 음식점을 거리순으로 보여 줍니다.</p>
+
+    <div class="preset-list" aria-label="추천 영화관 선택">
+      <button type="button" class="preset-btn" data-theater="CGV 용산아이파크몰">CGV 용산</button>
+      <button type="button" class="preset-btn" data-theater="메가박스 코엑스">메가박스 코엑스</button>
+      <button type="button" class="preset-btn" data-theater="롯데시네마 월드타워">롯데시네마 월드타워</button>
+      <button type="button" class="preset-btn" data-theater="CGV 대전터미널">CGV 대전터미널</button>
+    </div>
+
+    <form id="search-form" class="search-form">
+      <input id="q" type="search" value="CGV 용산아이파크몰" placeholder="영화관 이름을 입력하세요 (예: 메가박스 성수)" aria-label="영화관 이름">
+      <button type="submit">맛집 검색</button>
+    </form>
+
+    <div id="map" class="map-box" aria-label="영화관 및 주변 맛집 지도"></div>
 
     <!-- 결과 칸: app.js가 API 결과를 넣습니다(상태 문구는 setState가 이 바로 위에 넣음) -->
     <section id="result" class="result"></section>
