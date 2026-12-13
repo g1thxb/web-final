@@ -30,8 +30,6 @@ async function loadPlusOne() {
     // 3. 응답 경로 찾기: console.log(data)로 펼쳐 보며 화면에 쓸 값의 경로를 찾습니다(예: data.response.body.items.item).
     // 4. 화면에 넣기: setState(result, "done", "") 뒤 값을 result에 넣습니다(HTML로 넣을 때는 escapeHTML).
     //    0건이면 setState(result, "empty", "찾은 결과가 없습니다.")
-    searchTheaterAndFood();
-    setState(result, "empty", "아직 만들지 않았습니다(app.js의 4단계 주석을 따라 채웁니다).");   // 다 만들면 이 줄을 지움
   } catch (err) {
     setState(result, "error", "불러오지 못했습니다(" + err.message + ")");
   }
